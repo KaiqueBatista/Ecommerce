@@ -1,0 +1,145 @@
+/*detalhes */
+.pagina-detalhe {
+  width: min(1126px, calc(100% - 48px));
+  min-height: 600px;
+  margin: 0 auto;
+  padding: 64px 0;
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(0, 1fr);
+  align-items: center;
+  gap: 64px;
+}
+
+
+/* imagem produto*/
+.imagem-detalhe {
+  width: 100%;
+  overflow: hidden;
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+}
+
+
+.imagem-detalhe img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+
+.imagem-detalhe:hover img {
+  transform: scale(1.02);
+}
+
+
+/* informaçao produto */
+.informacoes-detalhe {
+  max-width: 480px;
+}
+
+.categoria-detalhe {
+  margin-bottom: 12px;
+  color: var(--text-muted);
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+
+.informacoes-detalhe h1 {
+  margin: 0;
+  font-size: 42px;
+  line-height: 1.1;
+  letter-spacing: -1.2px;
+}
+
+
+/* preço */
+.preco-detalhe {
+  margin-top: 20px;
+  color: var(--text);
+  font-size: 28px;
+  font-weight: 800;
+}
+
+
+/* descricao */
+.descricao-detalhe {
+  margin-top: 20px;
+  color: var(--text-light);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+
+/* Add no carrinho */
+.botao-detalhe {
+  width: 100%;
+  margin-top: 32px;
+  padding: 14px 20px;
+  background: var(--primary);
+  color: #ffffff;
+  border: 1px solid var(--primary);
+  border-radius: var(--radius-sm);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+
+.botao-detalhe:hover {
+  background: var(--primary-hover);
+  transform: translateY(-1px);
+}
+
+
+.botao-detalhe:active {
+  transform: translateY(0);
+}
+
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .pagina-detalhe {
+    width: calc(100% - 40px);
+    padding: 40px 0;
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+
+  .informacoes-detalhe {
+    max-width: none;
+  }
+
+
+  .informacoes-detalhe h1 {
+    font-size: 34px;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .pagina-detalhe {
+    width: calc(100% - 32px);
+    padding: 28px 0;
+  }
+
+
+  .informacoes-detalhe h1 {
+    font-size: 30px;
+  }
+
+
+  .preco-detalhe {
+    font-size: 24px;
+  }
+}
